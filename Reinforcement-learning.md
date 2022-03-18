@@ -51,6 +51,8 @@ class CartPole:
 # DQN for Multi-agent RL
 [Github](https://github.com/mohammadasghari/dqn-multi-agent-rl)
 
+해당 예시 같은 경우에는 predators and prey 케이스를 pygame 라이브러리를 사용하여 구현하였으므로 큰 도움이 될 것으로 보인다.
+
 ```
 ...
 for xrange():
